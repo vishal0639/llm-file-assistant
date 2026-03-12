@@ -1,0 +1,25 @@
+JOHN DOE
+--------
+Email: john.doe@email.com | Phone: (555) 123-4567
+
+SUMMARY
+-------
+Software engineer with 5+ years of experience in Python, JavaScript, and cloud platforms. Strong background in backend systems and API design.
+
+EXPERIENCE
+----------
+Senior Software Engineer, Tech Corp (2020–Present)
+- Led migration to microservices using Python and FastAPI
+- Built CI/CD pipelines and improved deployment reliability
+
+Software Engineer, StartupXYZ (2018–2020)
+- Developed REST APIs and internal tools in Python
+- Collaborated with product on feature prioritization
+
+SKILLS
+------
+Python, JavaScript, SQL, AWS, Docker, Git, REST APIs
+
+EDUCATION
+---------
+B.S. Computer Science, State University (2018)

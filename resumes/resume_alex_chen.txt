@@ -1,0 +1,25 @@
+ALEX CHEN
+---------
+Email: alex.chen@email.com | Phone: (555) 246-8135
+
+SUMMARY
+-------
+Full-stack developer with strong Python and React experience. Passionate about clean code, testing, and developer experience.
+
+WORK EXPERIENCE
+---------------
+Full-Stack Developer, WebDev Solutions (2020–Present)
+- Built and maintained Python (Django) backends and React frontends
+- Introduced automated testing and code review practices
+
+Junior Developer, Digital Agency (2018–2020)
+- Developed Python scripts and small web applications
+- Gained experience with Python, JavaScript, and databases
+
+SKILLS
+------
+Python, Django, React, JavaScript, PostgreSQL, Docker, Linux
+
+EDUCATION
+---------
+B.S. Computer Science, University of Tech (2018)

@@ -1,0 +1,26 @@
+JANE SMITH
+----------
+Email: jane.smith@email.com | Phone: (555) 987-6543
+
+PROFESSIONAL SUMMARY
+--------------------
+Data engineer and Python developer with expertise in ETL pipelines, data modeling, and machine learning workflows. Experience with Spark and cloud data platforms.
+
+EXPERIENCE
+----------
+Data Engineer, DataFlow Inc (2021–Present)
+- Designed and maintained Python-based ETL pipelines
+- Implemented data quality checks and monitoring
+
+Analytics Developer, Analytics Co (2019–2021)
+- Built dashboards and reports; automated data extraction with Python
+- Wrote SQL and Python scripts for ad-hoc analysis
+
+SKILLS
+------
+Python, PySpark, SQL, Pandas, AWS, Airflow, Tableau
+
+EDUCATION
+---------
+M.S. Data Science, Tech Institute (2019)
+B.S. Mathematics, City College (2017)

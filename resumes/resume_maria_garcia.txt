@@ -1,0 +1,25 @@
+MARIA GARCIA
+------------
+Email: maria.garcia@email.com | Phone: (555) 741-9630
+
+SUMMARY
+-------
+Product-minded software engineer with 4 years of Python development. Experience in fintech and building scalable APIs.
+
+EXPERIENCE
+----------
+Software Engineer, FinTech Solutions (2020–Present)
+- Developed payment and reporting services in Python
+- Worked with product and compliance on feature requirements
+
+Backend Developer, Finance Startup (2018–2020)
+- Built REST APIs and background jobs in Python
+- Integrated third-party APIs and internal services
+
+SKILLS
+------
+Python, FastAPI, PostgreSQL, Redis, AWS, REST, Agile
+
+EDUCATION
+---------
+B.S. Software Engineering, National University (2018)

@@ -1,0 +1,25 @@
+SAM WILSON
+----------
+Email: sam.wilson@email.com | Phone: (555) 369-2580
+
+PROFILE
+-------
+DevOps and backend engineer with 6 years of experience. Focus on reliability, automation, and Python-based tooling.
+
+EXPERIENCE
+----------
+DevOps Engineer, CloudFirst (2021–Present)
+- Managed Kubernetes clusters and Python-based automation
+- Implemented observability and incident response workflows
+
+Systems Engineer, Hosting Co (2018–2021)
+- Wrote Python and Bash scripts for deployment and monitoring
+- Maintained Linux servers and CI/CD pipelines
+
+SKILLS
+------
+Python, Linux, Kubernetes, Terraform, AWS, Prometheus, Git
+
+EDUCATION
+---------
+B.E. Computer Engineering, Engineering College (2018)

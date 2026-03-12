@@ -1,0 +1,25 @@
+ROBIN KUMAR
+-----------
+Email: robin.kumar@email.com | Phone: (555) 852-1470
+
+SUMMARY
+-------
+Backend engineer with 4 years of Python experience. Focus on API design, performance, and testing.
+
+EXPERIENCE
+----------
+Backend Engineer, ScaleUp Ltd (2020–Present)
+- Developed high-throughput services in Python and asyncio
+- Improved database query performance and caching strategies
+
+Software Developer, Software House (2018–2020)
+- Built internal tools and APIs in Python
+- Collaborated with frontend team on contract design
+
+SKILLS
+------
+Python, asyncio, PostgreSQL, Redis, Docker, pytest, REST
+
+EDUCATION
+---------
+B.Tech. Computer Science, Engineering University (2018)
